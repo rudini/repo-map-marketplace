@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "repo-map": {
+      "type": "local",
+      "command": "${PLUGIN_ROOT}/scripts/run-repomap.sh",
+      "args": []
+    }
+  }
+}

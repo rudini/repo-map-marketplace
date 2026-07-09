@@ -1,0 +1,12 @@
+{
+  "name": "repo-map-plugin",
+  "description": "Containerized repo-map MCP server (tree-sitter based) for efficient code context.",
+  "version": "0.1.0",
+  "author": {
+    "name": "YOUR NAME",
+    "email": "you@example.com"
+  },
+  "license": "MIT",
+  "keywords": ["repo-map", "tree-sitter", "mcp", "docker"],
+  "mcpServers": "./.mcp.json"
+}

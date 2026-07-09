@@ -1,0 +1,16 @@
+{
+  "name": "repo-map-marketplace",
+  "description": "Containerized, tree-sitter based repo-map MCP server for Claude Code and GitHub Copilot CLI.",
+  "owner": {
+    "name": "YOUR NAME",
+    "email": "you@example.com"
+  },
+  "plugins": [
+    {
+      "name": "repo-map-plugin",
+      "source": "./plugins/repo-map-plugin",
+      "description": "Containerized repo-map MCP server (tree-sitter based) for efficient code context.",
+      "version": "0.1.0"
+    }
+  ]
+}
