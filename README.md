@@ -133,13 +133,12 @@ running locally. `scripts/run-repomap.sh` runs:
 docker run -i --rm -v "$PROJECT_DIR:/repo:ro" -v repomap-cache:/cache "$REPOMAP_IMAGE"
 ```
 
-`REPOMAP_IMAGE` defaults to `ghcr.io/your-github-username/repo-map-server:latest`
-— **replace `your-github-username`** in `scripts/run-repomap.sh` with your
-own GitHub username/org before publishing this marketplace, and push the
-image with the included `.github/workflows/publish-image.yml` (builds and
-pushes to GHCR on every push to `main` that touches `server/`; needs no
-secrets beyond the default `GITHUB_TOKEN`). `docker run` pulls the image
-automatically on first use if it isn't cached locally.
+`REPOMAP_IMAGE` defaults to
+`ghcr.io/rudini/repo-map-server:latest`. The included
+`.github/workflows/publish-image.yml` builds and pushes the image to GHCR on
+every push to `master` that touches `server/`; it needs no secrets beyond the
+default `GITHUB_TOKEN`. `docker run` pulls the image automatically on first
+use if it isn't cached locally.
 
 If you'd rather not publish to a registry, build locally and point at the
 local tag instead:

@@ -23,7 +23,7 @@ import sys
 from pathlib import Path
 
 REPO = os.environ.get("REPOMAP_TEST_REPO")
-IMAGE = os.environ.get("REPOMAP_IMAGE", "ghcr.io/your-github-username/repo-map-server:latest")
+IMAGE = os.environ.get("REPOMAP_IMAGE", "ghcr.io/rudini/repo-map-server:latest")
 
 
 def skip(msg):

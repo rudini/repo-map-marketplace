@@ -2,7 +2,7 @@ name: Publish repo-map server image
 
 on:
   push:
-    branches: [main]
+    branches: [master]
     paths: ["server/**", ".github/workflows/publish-image.yml"]
   workflow_dispatch: {}
 

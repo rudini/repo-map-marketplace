@@ -14,7 +14,7 @@
 set -euo pipefail
 
 PROJECT_DIR="${REPOMAP_PROJECT_DIR:-${CLAUDE_PROJECT_DIR:-$PWD}}"
-IMAGE="${REPOMAP_IMAGE:-ghcr.io/your-github-username/repo-map-server:latest}"
+IMAGE="${REPOMAP_IMAGE:-ghcr.io/rudini/repo-map-server:latest}"
 
 if [ ! -d "$PROJECT_DIR" ]; then
   echo "repo-map: project directory not found: $PROJECT_DIR" >&2
